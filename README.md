@@ -1,7 +1,7 @@
 # Borde Assignment Submission
 
 ## Task 1 — Bash Script
-
+GitHub Repository: https://github.com/Diyaghosh1/Borde-Assignment1234567
 File: `Task_1_Bash/solution.sh`
 
 The script reads the provided file `1` and prints each line of its contents.
